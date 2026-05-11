@@ -1,0 +1,16 @@
+{
+    "name": "web-scrapper-local",
+    "version": "1.0.0",
+    "description": "Scraper local avec Puppeteer",
+    "main": "scraper.js",
+    "scripts": {
+        "start": "node --no-warnings=DeprecationWarning server.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.6",
+        "express": "^5.2.1",
+        "puppeteer": "^24.0.0",
+        "website-scraper": "^6.0.0",
+        "website-scraper-puppeteer": "^2.0.0"
+    }
+}
